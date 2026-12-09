@@ -1,8 +1,8 @@
 {
-  "run_id": "0727e4635a6b4eeb90bb7b491e7a6a9e",
+  "run_id": "39a0b8ede34a42c19e900213f04337cf",
   "monitor_id": "airport-candidate",
   "stage": "candidate_search",
-  "started_at": "2026-12-08T11:48:55.412743+00:00",
+  "started_at": "2026-12-09T12:39:05.899330+00:00",
   "status": "error",
   "snapshot_run_id": "f9ad6104f0d64b328b6dfbe0c4a73956",
   "effective_request": {
@@ -101,7 +101,7 @@
       "searchapi.io"
     ]
   },
-  "ended_at": "2026-12-08T11:48:55.608196+00:00",
+  "ended_at": "2026-12-09T12:39:06.068957+00:00",
   "error": "Hotel query or validation failed",
   "attempted_requests": 1,
   "error_diagnostics": {

@@ -1,8 +1,5 @@
 name: Hotel monitor executor
 on:
-  schedule:
-    # GitHub Actions cron uses UTC. 01:12 UTC = 09:12 Asia/Taipei.
-    - cron: "12 1 * * *"
   workflow_dispatch:
     inputs:
       monitor:

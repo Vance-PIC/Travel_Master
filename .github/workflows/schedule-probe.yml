@@ -1,10 +1,6 @@
 name: Schedule probe
 
 on:
-  schedule:
-    # Temporary scheduler diagnostic. No API calls, secrets, or travel data writes.
-    - cron: "12 10 * * *"
-      timezone: "Asia/Taipei"
   workflow_dispatch:
 
 permissions:
